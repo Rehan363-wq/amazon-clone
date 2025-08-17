@@ -1,0 +1,487 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#navbar{
+    background-color: #0F1111;
+    height: 60px;
+    width: 1485px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+.item{
+    color: white;
+}
+
+.item:hover{
+    border: 2px solid white;
+}
+
+.item0{
+    width: 140px;
+    height: 50px;
+    /* border: 2px solid aqua; */
+    background-image: url("images/amazone-white.png");
+    background-size: contain;
+    background-repeat:no-repeat;
+    background-position: center;
+    display: flex;
+
+}
+
+.item1{
+    height: 55px;
+    width: 150px;
+    display: flex;
+    display: block;   
+}
+
+.bluer{
+    font-size: 0.85rem;
+    font-weight:lighter;
+    margin-left: 20px;
+    color: #cccccc;
+}
+.jango{
+    font-size: 20px; 
+    display: inline-block;
+    font-weight: bold;
+}
+
+.parent{
+    display: flex;
+    align-items: center;
+}
+
+.item2{
+    width: 570px;
+    height: 60px;
+    /* border: 2px solid aqua; */
+    display: flex;
+    align-items: center;
+}
+#sell{
+    width: 51px;
+    height: 40px;
+    background-color: #f3f3f3;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    /* border-radius: 4px; */
+    padding: 7px;
+    border: none;
+    text-align: center;
+}
+.inp{
+    width: 465px;
+    height: 40px;
+    background-color: white;
+    font-size: 1rem;
+    border: none;
+    /* border-radius: 4px; */
+
+}
+.thir{
+    height: 40px;
+    width: 45px;
+    /* border: 2px solid aqua; */
+    background-color: rgb(222, 135, 35);
+    /* text-align: center; */
+    border: none;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+
+.effect{
+    height: 40px;
+    display: flex;
+    width: 561px;
+    border-radius: 5px;
+}
+.effect:hover{
+    border: 2px solid orange;
+}
+
+.inp:active{
+    border: 2px solid orange;
+}
+
+.item3{
+    width: 75px;
+    height: 55px;
+    /* border: 2px solid aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.item4{
+
+    width: 150px;
+    height: 55px;
+    /* border: 2px solid aqua; */
+    /* display: flex; */
+}
+.para{
+    margin-top: 13px;
+}
+
+.item5{
+    width: 85px;
+    height: 55px;
+    /* border: 2px solid aqua; */
+    /* display: flex; */
+}
+
+.mar{
+    margin-top: 13px;
+}
+.item6{
+    width: 65px;
+    height: 55px;
+    /* border: 2px solid aqua; */
+    display: flex; 
+    justify-content: center;
+    align-items: center;   
+}
+.item6 i{
+    font-size: 30px;
+}
+
+/* desine nav bar no 2  */
+
+.navbar2{
+    width: 1485px;         
+    height: 40px; 
+    background-color: #222f3d;
+    display: flex;
+    justify-content: space-between;        
+}
+
+.box1{
+    width: 60px;
+    height: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    padding: 4px;
+}
+
+.box2{
+    height: 20px;
+    width: 53px;
+    color: white;
+    padding: 8px;
+}
+
+.box3{
+    height: 27px;
+    width: 83px;
+    color: white;
+    padding-top: 10px;
+}
+
+.box4{
+    height: 27px;
+    width: 43px;
+    color: white;
+    padding-top: 10px;
+}
+.box5{
+    height: 27px;
+    width: 87px;
+    color: white;
+    padding-top: 10px;
+}
+
+.box6{
+    height: 27px;
+    width: 104px;
+    color: white;
+    padding-top: 10px;
+}
+
+.box7{
+    height: 27px;
+    width: 69px;
+    color: white;
+    padding-top: 10px;
+}
+
+.box8{
+    width: 65px;
+    height: 27px;
+    color: white;
+    padding-top: 10px;
+}
+.box9{
+    width: 418px;
+    height: 35px;
+   background-image: url("images/navbar-img.jpg");
+   background-size: cover;
+   background-repeat:no-repeat;
+   background-position: center;
+}
+
+
+.hero{
+    width: 1485px;
+    height: 400px;
+    background-image: url("images/back-img2.jpg");
+    background-size: cover;
+}
+
+.shope{
+    width: 100%;
+    height: 380px;
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    background-color: rgba(237, 166, 36,0.5);
+}
+.con{
+    width: 330px;
+    height: 355px;
+    /* border: 2px solid black; */
+}
+
+
+
+.con1 {
+  background: #fff;
+  width: 330px;
+  padding: 18px 18px 10px 18px;
+  /* border-radius: 10px; */
+  box-shadow: 0 0 12px rgba(0,0,0,0.10);
+  margin: 0px;
+  height: 342px;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 15px;
+}
+
+.ite .imgbox {
+  width: 120px;
+  height: 80px;
+  /* border-radius: 5px; */
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 6px;
+  border: 2px solid black;
+}
+
+/* Example background images will be set like this: */
+.img1 {
+     background-image: url("images/div-img1.jpg");
+     background-size: cover;
+ }
+.img2 { background-image: url('images/div-img2.jpg'); 
+}
+.img3 { background-image: url('images/div-img3.jpg'); 
+}
+.img4 { background-image: url('images/div-img4.jpg'); 
+}
+/* Yahan apni images ke URLs dal dena */
+
+.ite p {
+  font-size: 14px;
+  margin: 0;
+  
+}
+
+.explore {
+  color: #0073bb;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.con2 {
+  background: #fff;
+  width: 330px;
+  padding: 18px 18px 10px 18px;
+  /* border-radius: 10px; */
+  box-shadow: 0 0 12px rgba(0,0,0,0.10);
+  margin: 0px;
+  height: 342px;
+}
+
+.img2-1 {
+     background-image: url("images/div2-img1.jpg");
+     background-size: cover;
+ }
+.img2-2 { background-image: url('images/div2-img2.jpg'); 
+}
+.img2-3 { background-image: url('images/div2-img3.jpg'); 
+}
+.img2-4 { background-image: url('images/div2-img4.jpg'); 
+}
+
+.con3 {
+  background: #fff;
+  width: 330px;
+  padding: 18px 18px 10px 18px;
+  /* border-radius: 10px; */
+  box-shadow: 0 0 12px rgba(0,0,0,0.10);
+  margin: 0px;
+  height: 342px;
+}
+
+.img3-1 {
+     background-image: url("images/div3-img1.jpg");
+     background-size: cover;
+ }
+.img3-2 { background-image: url('images/div3-img2.jpg'); 
+}
+.img3-3 { background-image: url('images/div3-img3.jpg'); 
+}
+.img3-4 { background-image: url('images/div3-img4.jpg'); 
+}
+
+
+.con4 {
+  background: #fff;
+  width: 330px;
+  padding: 18px 18px 10px 18px;
+  /* border-radius: 10px; */
+  box-shadow: 0 0 12px rgba(0,0,0,0.10);
+  margin: 0px;
+  height: 342px;
+}
+
+.img4-1 {
+     background-image: url("images/div4-img1.jpg");
+     background-size: cover;
+ }
+.img4-2 { background-image: url('images/div4-img2.jpg'); 
+}
+.img4-3 { background-image: url('images/div4-img3.jpg'); 
+}
+.img4-4 { background-image: url('images/div4-img4.jpg'); 
+}
+
+.img5-1 {
+     background-image: url("images/div5-img1.jpg");
+     background-size: cover;
+ }
+.img5-2 { background-image: url('images/div5-img2.jpg'); 
+}
+.img5-3 { background-image: url('images/div5-img3.jpg'); 
+}
+.img5-4 { background-image: url('images/div5-img4.jpg'); 
+}
+
+
+.img6-1 {
+     background-image: url("images/div6-img1.jpg");
+     background-size: cover;
+ }
+.img6-2 { background-image: url('images/div6-img2.jpg'); 
+}
+.img6-3 { background-image: url('images/div6-img3.jpg'); 
+}
+.img6-4 { background-image: url('images/div6-img4.jpg'); 
+}
+
+.img7-1 {
+     background-image: url("images/div7-img1.jpg");
+     background-size: cover;
+ }
+.img7-2 { background-image: url('images/div7-img2.jpg'); 
+}
+.img7-3 { background-image: url('images/div7-img3.jpg'); 
+}
+.img7-4 { background-image: url('images/div7-img4.jpg'); 
+}
+
+.foot1{
+    height: 35px;
+    width: 100%;
+    /* border: 2px solid black; */
+    margin-top: 10px;
+    text-align: center;
+    padding-top: 20px;
+    background-color: #37475a;
+    color: white;
+}
+.foot1:hover{
+    background-color: #3f5979;
+}
+
+.foot2{
+    height: 400px;
+    width: 100%;
+    background-color: #222f3d;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.li{
+    margin-top: 40px;
+    width: 20%;
+    height: 330px;
+    /* border: 2px solid white; */
+    color: white;
+}
+
+.setli{
+    list-style-type: none;
+}
+
+.xl{
+    margin-top: 10px;
+    margin-left: 8px;
+    font-size: 0.90rem;
+}
+
+.foot4{
+    height: 65px;
+    width: 100%;
+    background-color:  #222f3d;
+    border-top: 0.3px solid white ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.amz{
+    height: 30px;
+    width: 100px;
+    background-image: url("images/amazone-white.png");
+    background-size: cover;
+}
+
+.foot5{
+    height: 50px;
+    width: 100%;
+    background-color: #0F1111;
+    color: white;
+    text-align: center;
+}
+
+.injo{
+    display: inline-block;
+    margin-left: 12px;
+    font-size: 0.85rem;
+}
+
+.roc{
+    font-size: 0.85rem;
+}
